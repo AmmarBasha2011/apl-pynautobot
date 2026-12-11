@@ -1,0 +1,20 @@
+{
+  "name": "pynautobot",
+  "package": "pynautobot",
+  "version": "1.0.0",
+  "title": "مكتبة pynautobot للغة APL",
+  "description": "مكتبة pynautobot للغة APL. كلمات عربية للغة APL تلف حزمة pynautobot.",
+  "entry": "pynautobot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pynautobot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pynautobot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pynautobot"
+}
